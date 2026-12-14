@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en-AU" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Enquire | Buenos Perros Sydney Dog Walking</title>
+  <meta name="description" content="Enquire about dog walking in Sydney. Send us a message, call or book a free Meet & Greet with Buenos Perros.">
+  <meta name="theme-color" content="#17332a">
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/site.css">
+
+  <!-- Lucide Icons (CDN) -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="bg-cream-50 text-slate-700 antialiased overflow-x-hidden">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-forest-900 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to content</a>
+
+  <!-- ===================== GLOBAL NAVBAR ===================== -->
+  <header class="sticky top-0 z-50 bg-cream-50/90 backdrop-blur-md border-b-[3px] border-forest-950">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 lg:h-20 flex items-center justify-between" aria-label="Main navigation">
+      <a href="index.html" class="flex items-center gap-2.5 group" aria-label="Buenos Perros – home">
+        <span class="grid place-items-center w-10 h-10 rounded-2xl bg-sun-400 text-forest-950 border-2 border-forest-950 shadow-[3px_3px_0_0_#0d1f19] -rotate-6 group-hover:rotate-6 transition-all duration-300"><i data-lucide="dog"></i></span>
+        <span class="leading-tight">
+          <span class="block font-display text-2xl text-forest-950 leading-none">Buenos Perros</span>
+          <span class="block text-[11px] font-medium text-slate-500 uppercase tracking-wider">Sydney Dog Walking</span>
+        </span>
+      </a>
+
+      <ul class="hidden lg:flex items-center gap-1">
+        <li><a href="index.html" class="inline-block px-4 py-2 rounded-full text-sm font-bold text-forest-900 border-2 border-transparent hover:border-forest-950 hover:bg-mint-200 hover:rotate-2 transition-all duration-300">Home</a></li><li><a href="about.html" class="inline-block px-4 py-2 rounded-full text-sm font-bold text-forest-900 border-2 border-transparent hover:border-forest-950 hover:bg-mint-200 hover:rotate-2 transition-all duration-300">About</a></li><li><a href="services.html" class="inline-block px-4 py-2 rounded-full text-sm font-bold text-forest-900 border-2 border-transparent hover:border-forest-950 hover:bg-mint-200 hover:rotate-2 transition-all duration-300">Services</a></li><li><a href="areas.html" class="inline-block px-4 py-2 rounded-full text-sm font-bold text-forest-900 border-2 border-transparent hover:border-forest-950 hover:bg-mint-200 hover:rotate-2 transition-all duration-300">Areas &amp; FAQ</a></li><li><a href="contact.html" class="active inline-block px-4 py-2 rounded-full text-sm font-extrabold text-forest-950 bg-sun-400 border-2 border-forest-950 -rotate-2" aria-current="page">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-2">
+        <button type="button" data-modal-open="book-modal" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full pop-sm bg-zest-300 hover:bg-zest-400 text-forest-950 text-sm font-semibold transition-all duration-300">
+          <i data-lucide="calendar-check" class="!w-4 !h-4"></i>Book a Free Meet &amp; Greet
+        </button>
+        <button type="button" id="menu-toggle" class="lg:hidden grid place-items-center w-11 h-11 rounded-full text-forest-950 border-2 border-forest-950 bg-white hover:bg-sun-400 transition-all duration-300" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+          <i data-lucide="menu" class="icon-open"></i><i data-lucide="x" class="icon-close hidden"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="lg:hidden hidden border-t border-forest-100 bg-cream-50">
+      <ul class="max-w-7xl mx-auto px-4 py-4 space-y-1">
+        <li><a href="index.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-lg font-bold text-forest-900 hover:bg-mint-200 transition-all duration-300">Home<i data-lucide="chevron-right" class="text-slate-400"></i></a></li><li><a href="about.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-lg font-bold text-forest-900 hover:bg-mint-200 transition-all duration-300">About<i data-lucide="chevron-right" class="text-slate-400"></i></a></li><li><a href="services.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-lg font-bold text-forest-900 hover:bg-mint-200 transition-all duration-300">Services<i data-lucide="chevron-right" class="text-slate-400"></i></a></li><li><a href="areas.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-lg font-bold text-forest-900 hover:bg-mint-200 transition-all duration-300">Areas &amp; FAQ<i data-lucide="chevron-right" class="text-slate-400"></i></a></li><li><a href="contact.html" class="active flex items-center justify-between px-4 py-3 rounded-2xl text-lg font-extrabold text-forest-950 bg-sun-400 border-2 border-forest-950" aria-current="page">Contact<i data-lucide="paw-print" class="text-terracotta-500"></i></a></li>
+        <li class="pt-3">
+          <button type="button" data-modal-open="book-modal" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full pop-sm bg-zest-300 hover:bg-zest-400 text-forest-950 font-semibold shadow-lg transition-all duration-300">
+            <i data-lucide="calendar-check"></i>Book a Free Meet &amp; Greet
+          </button>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Page header -->
+    <section class="relative overflow-hidden bg-lilac-300 dots border-b-[3px] border-forest-950">
+      <i data-lucide="paw-print" class="absolute -left-6 bottom-4 !w-32 !h-32 text-forest-950/10 -rotate-12" aria-hidden="true"></i>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-[1fr_auto] gap-10 items-center">
+        <div>
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sun-400 text-forest-950 pop-sm -rotate-2 text-xs font-extrabold uppercase tracking-wider"><i data-lucide="message-circle" class="!w-4 !h-4"></i>Contact</span>
+          <h1 class="mt-6 text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[0.95] text-forest-950 max-w-4xl">Let's have a chat about your dog.</h1>
+          <p class="mt-6 text-lg sm:text-xl font-medium text-forest-950/80 max-w-2xl">Send an enquiry below or book a free Meet &amp; Greet. We reply within [1 business day].</p>
+        </div>
+        <div class="hidden lg:grid place-items-center w-56 h-56 rounded-full bg-white border-[3px] border-forest-950 shadow-[8px_8px_0_0_#0d1f19] floaty" style="--r:6deg" aria-hidden="true">
+          <i data-lucide="message-circle" class="!w-24 !h-24 text-forest-900"></i>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 grid lg:grid-cols-[1.4fr_1fr] gap-10 items-start">
+
+      <!-- Enquiry form -->
+      <div class="bg-white rounded-2xl pop p-6 sm:p-10">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-forest-900">Send an enquiry</h2>
+        <p class="mt-2 text-slate-600">Tell us a bit about you and your dog. Fields marked <span class="text-terracotta-600 font-bold">*</span> are required.</p>
+
+        <form id="contact-form" class="mt-8 space-y-8" novalidate>
+          <!-- TODO: connect to your backend / form service before launch -->
+          <fieldset class="space-y-4">
+            <legend class="inline-block px-3.5 py-1.5 rounded-full bg-terracotta-500 text-white text-xs font-extrabold uppercase tracking-wider -rotate-2 border-2 border-forest-950">About you</legend>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="c-owner" class="block text-sm font-semibold text-forest-900">Full name <span class="text-terracotta-600">*</span></label>
+                <input id="c-owner" name="owner" type="text" required autocomplete="name" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+              </div>
+              <div>
+                <label for="c-email" class="block text-sm font-semibold text-forest-900">Email <span class="text-terracotta-600">*</span></label>
+                <input id="c-email" name="email" type="email" required autocomplete="email" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+              </div>
+              <div>
+                <label for="c-phone" class="block text-sm font-semibold text-forest-900">Phone <span class="text-terracotta-600">*</span></label>
+                <input id="c-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="04XX XXX XXX" pattern="^(\+?61|0)[2-478]([ -]?[0-9]){8}$" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+              </div>
+              <div>
+                <label for="c-suburb" class="block text-sm font-semibold text-forest-900">Suburb <span class="text-terracotta-600">*</span></label>
+                <input id="c-suburb" name="suburb" type="text" required autocomplete="address-level2" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="space-y-4">
+            <legend class="inline-block px-3.5 py-1.5 rounded-full bg-terracotta-500 text-white text-xs font-extrabold uppercase tracking-wider -rotate-2 border-2 border-forest-950">About your dog</legend>
+            <div class="grid sm:grid-cols-3 gap-4">
+              <div>
+                <label for="c-dog" class="block text-sm font-semibold text-forest-900">Dog's name <span class="text-terracotta-600">*</span></label>
+                <input id="c-dog" name="dog" type="text" required class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+              </div>
+              <div>
+                <label for="c-breed" class="block text-sm font-semibold text-forest-900">Breed</label>
+                <input id="c-breed" name="breed" type="text" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+              </div>
+              <div>
+                <label for="c-age" class="block text-sm font-semibold text-forest-900">Age</label>
+                <select id="c-age" name="age" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+                  <option value="">Select…</option>
+                  <option>Puppy (under 1 year)</option>
+                  <option>Adult (1–7 years)</option>
+                  <option>Senior (8+ years)</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="c-service" class="block text-sm font-semibold text-forest-900">Service you're interested in <span class="text-terracotta-600">*</span></label>
+              <select id="c-service" name="service" required class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+                <option value="">Select a service…</option>
+                <option>Dog Walking Solo</option>
+                <option>Dog Walking Groups</option>
+                <option>Pet Sitting</option>
+                <option>Feed Animals</option>
+                <option>Not sure yet – please advise</option>
+              </select>
+            </div>
+            <div>
+              <span class="block text-sm font-semibold text-forest-900" id="days-label">Preferred days</span>
+              <div class="mt-2 flex flex-wrap gap-2" role="group" aria-labelledby="days-label">
+                <label class="cursor-pointer"><input type="checkbox" name="days" value="Mon" class="peer sr-only"><span class="inline-block px-4 py-2 rounded-xl ring-1 ring-slate-200 text-sm font-medium peer-checked:bg-forest-800 peer-checked:text-white peer-checked:ring-forest-800 peer-focus-visible:ring-2 peer-focus-visible:ring-forest-500 transition-all duration-300">Mon</span></label>
+                <label class="cursor-pointer"><input type="checkbox" name="days" value="Tue" class="peer sr-only"><span class="inline-block px-4 py-2 rounded-xl ring-1 ring-slate-200 text-sm font-medium peer-checked:bg-forest-800 peer-checked:text-white peer-checked:ring-forest-800 peer-focus-visible:ring-2 peer-focus-visible:ring-forest-500 transition-all duration-300">Tue</span></label>
+                <label class="cursor-pointer"><input type="checkbox" name="days" value="Wed" class="peer sr-only"><span class="inline-block px-4 py-2 rounded-xl ring-1 ring-slate-200 text-sm font-medium peer-checked:bg-forest-800 peer-checked:text-white peer-checked:ring-forest-800 peer-focus-visible:ring-2 peer-focus-visible:ring-forest-500 transition-all duration-300">Wed</span></label>
+                <label class="cursor-pointer"><input type="checkbox" name="days" value="Thu" class="peer sr-only"><span class="inline-block px-4 py-2 rounded-xl ring-1 ring-slate-200 text-sm font-medium peer-checked:bg-forest-800 peer-checked:text-white peer-checked:ring-forest-800 peer-focus-visible:ring-2 peer-focus-visible:ring-forest-500 transition-all duration-300">Thu</span></label>
+                <label class="cursor-pointer"><input type="checkbox" name="days" value="Fri" class="peer sr-only"><span class="inline-block px-4 py-2 rounded-xl ring-1 ring-slate-200 text-sm font-medium peer-checked:bg-forest-800 peer-checked:text-white peer-checked:ring-forest-800 peer-focus-visible:ring-2 peer-focus-visible:ring-forest-500 transition-all duration-300">Fri</span></label>
+                <label class="cursor-pointer"><input type="checkbox" name="days" value="Sat" class="peer sr-only"><span class="inline-block px-4 py-2 rounded-xl ring-1 ring-slate-200 text-sm font-medium peer-checked:bg-forest-800 peer-checked:text-white peer-checked:ring-forest-800 peer-focus-visible:ring-2 peer-focus-visible:ring-forest-500 transition-all duration-300">Sat</span></label>
+              </div>
+            </div>
+            <div>
+              <label for="c-message" class="block text-sm font-semibold text-forest-900">Anything we should know?</label>
+              <textarea id="c-message" name="message" rows="4" placeholder="Temperament, lead manners, health notes, other dogs or kids at home…" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300 resize-y"></textarea>
+            </div>
+          </fieldset>
+
+          <div class="flex items-start gap-3">
+            <input id="c-consent" name="consent" type="checkbox" required class="mt-1 w-5 h-5 rounded border-slate-300 text-forest-700 focus:ring-forest-500">
+            <label for="c-consent" class="text-sm text-slate-600">I agree to Buenos Perros using these details to respond to my enquiry, in line with the [Privacy Policy]. <span class="text-terracotta-600">*</span></label>
+          </div>
+
+          <p id="contact-error" class="hidden text-sm font-medium text-terracotta-600" role="alert">Please complete all required fields (check your email and Australian phone number).</p>
+
+          <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full pop-sm bg-zest-300 hover:bg-zest-400 text-forest-950 font-bold transition-all duration-300"><i data-lucide="send" class="!w-4 !h-4"></i>Send enquiry</button>
+        </form>
+
+        <div id="contact-success" class="hidden mt-8 rounded-2xl bg-forest-50 ring-1 ring-forest-100 p-8 text-center" tabindex="-1" aria-live="polite">
+          <span class="mx-auto grid place-items-center w-16 h-16 rounded-full bg-sun-400 border-[3px] border-forest-950 text-forest-950"><i data-lucide="circle-check" class="!w-8 !h-8"></i></span>
+          <h3 class="mt-4 text-xl font-extrabold text-forest-900">Cheers, <span id="contact-success-name"></span>! Enquiry received.</h3>
+          <p class="mt-2 text-slate-600">We'll get back to you within [1 business day]. Keep an eye on your inbox (and junk folder, just in case).</p>
+          <button type="button" id="contact-reset" class="mt-6 inline-flex items-center gap-2 px-6 py-3 rounded-full pop-sm bg-forest-800 hover:bg-forest-900 text-white font-semibold transition-all duration-300">Send another enquiry</button>
+        </div>
+      </div>
+
+      <!-- Side panel -->
+      <aside class="space-y-6 lg:sticky lg:top-28">
+        <!-- Availability status -->
+        <div class="rounded-2xl bg-forest-900 dots-light text-white p-6 pop">
+          <p class="text-xs font-semibold uppercase tracking-wider text-amber-300">Availability</p>
+          <div class="mt-3 flex items-center gap-3">
+            <span id="status-dot" class="relative flex w-3 h-3"><span class="relative inline-flex rounded-full w-3 h-3 bg-slate-400"></span></span>
+            <p id="status-label" class="font-bold">Checking…</p>
+          </div>
+          <p id="status-time" class="mt-1 text-sm text-forest-100/80"></p>
+          <div class="mt-4 rounded-xl bg-white p-4">
+            <p id="status-intake" class="text-sm font-semibold text-forest-700">Accepting new clients</p>
+            <p class="mt-1 text-xs text-slate-500">Next Meet &amp; Greet slots: [e.g. this week]</p>
+          </div>
+        </div>
+
+        <!-- Direct details -->
+        <div class="rounded-2xl bg-white pop p-6">
+          <h2 class="font-extrabold text-lg text-forest-900">Contact details</h2>
+          <!-- EDIT: replace placeholders with real details -->
+          <ul class="mt-5 space-y-4 text-sm">
+            <li class="flex items-start gap-3"><span class="grid place-items-center w-10 h-10 rounded-xl bg-forest-100 text-forest-700"><i data-lucide="phone"></i></span><div><p class="text-slate-500">Call or text</p><a href="tel:0431379641" class="font-bold text-forest-900 hover:text-terracotta-600 transition-all duration-300">[0431-379-641]</a></div></li>
+            <li class="flex items-start gap-3"><span class="grid place-items-center w-10 h-10 rounded-xl bg-forest-100 text-forest-700"><i data-lucide="mail"></i></span><div><p class="text-slate-500">Email</p><a href="mailto:hello@example.com" class="font-bold text-forest-900 hover:text-terracotta-600 transition-all duration-300 break-all">[EMAIL: hello@yourdomain.com.au]</a></div></li>
+            <li class="flex items-start gap-3"><span class="grid place-items-center w-10 h-10 rounded-xl bg-forest-100 text-forest-700"><i data-lucide="instagram"></i></span><div><p class="text-slate-500">Instagram</p><a href="https://www.instagram.com/madera_entre_perros/" target="_blank" rel="noopener noreferrer" aria-label="Visit Instagram profile @madera_entre_perros" class="font-bold text-forest-900 hover:text-terracotta-600 transition-all duration-300 break-all">@madera_entre_perros</a></div></li>
+            <li class="flex items-start gap-3"><span class="grid place-items-center w-10 h-10 rounded-xl bg-forest-100 text-forest-700"><i data-lucide="map-pin"></i></span><div><p class="text-slate-500">Based in</p><p class="font-bold text-forest-900">[Base suburb], Sydney NSW [Postcode]</p><p class="text-xs text-slate-500 mt-0.5">Mobile service – we come to you.</p></div></li>
+            <li class="flex items-start gap-3"><span class="grid place-items-center w-10 h-10 rounded-xl bg-forest-100 text-forest-700"><i data-lucide="clock"></i></span><div><p class="text-slate-500">Hours</p><p class="font-bold text-forest-900">Mon–Fri [6:30 am – 6:30 pm]<br>Sat [7:00 am – 12:00 pm]</p></div></li>
+            <li class="flex items-start gap-3"><span class="grid place-items-center w-10 h-10 rounded-xl bg-forest-100 text-forest-700"><i data-lucide="badge-check"></i></span><div><p class="text-slate-500">Business</p><p class="font-bold text-forest-900">[ABN: XX XXX XXX XXX]</p></div></li>
+          </ul>
+        </div>
+
+        <!-- Map -->
+        <div class="rounded-2xl overflow-hidden pop bg-white">
+          <!-- EDIT: change "Sydney+NSW" to your base suburb -->
+          <iframe title="Map of our Sydney service area" src="https://www.google.com/maps?q=Sydney+NSW&output=embed" class="w-full h-64 border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <p class="px-5 py-3 text-xs text-slate-500 flex items-center gap-2"><i data-lucide="info" class="!w-4 !h-4"></i>We're a mobile service. See <a href="areas.html" class="font-semibold text-terracotta-600 underline underline-offset-2">all suburbs we cover</a>.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <!-- ===================== GLOBAL FOOTER ===================== -->
+  <footer class="relative bg-forest-950 dots-light text-forest-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="lg:col-span-1">
+        <a href="index.html" class="flex items-center gap-2.5">
+          <span class="grid place-items-center w-10 h-10 rounded-2xl bg-sun-400 text-forest-950 border-2 border-forest-950 -rotate-6"><i data-lucide="dog"></i></span>
+          <span class="font-display text-white text-2xl">Buenos Perros</span>
+        </a>
+        <p class="mt-4 text-sm text-forest-200/80 leading-relaxed">Positive, safety-first dog walking for Sydney neighbourhoods. Police-checked, Pet First Aid trained and heat-aware all year round.</p>
+      </div>
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-wider text-white">Explore</h2>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="index.html" class="hover:text-amber-300 transition-all duration-300">Home</a></li>
+          <li><a href="about.html" class="hover:text-amber-300 transition-all duration-300">About &amp; Safety</a></li>
+          <li><a href="services.html" class="hover:text-amber-300 transition-all duration-300">Services</a></li>
+          <li><a href="areas.html" class="hover:text-amber-300 transition-all duration-300">Service Areas &amp; FAQ</a></li>
+          <li><a href="contact.html" class="hover:text-amber-300 transition-all duration-300">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-wider text-white">Get in touch</h2>
+        <ul class="mt-4 space-y-3 text-sm">
+          <!-- EDIT: replace placeholder phone / email -->
+          <li class="flex items-center gap-2.5"><i data-lucide="phone" class="!w-4 !h-4 text-amber-300"></i><a href="tel:0431379641" class="hover:text-amber-300 transition-all duration-300">[0431-379-641]</a></li>
+          <li class="flex items-center gap-2.5"><i data-lucide="mail" class="!w-4 !h-4 text-amber-300"></i><a href="mailto:hello@example.com" class="hover:text-amber-300 transition-all duration-300">[EMAIL: hello@yourdomain.com.au]</a></li>
+          <li class="flex items-center gap-2.5"><i data-lucide="map-pin" class="!w-4 !h-4 text-amber-300"></i><span>[Base suburb], Sydney NSW</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-wider text-white">Ready when you are</h2>
+        <p class="mt-4 text-sm text-forest-200/80">Start with a free, no-obligation Meet &amp; Greet at your place.</p>
+        <button type="button" data-modal-open="book-modal" class="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-sun-400 hover:bg-sun-300 text-forest-950 text-sm font-extrabold border-2 border-forest-950 shadow-[3px_3px_0_0_#ffb59a] transition-all duration-300">
+          Book a Free Meet &amp; Greet<i data-lucide="arrow-right" class="!w-4 !h-4"></i>
+        </button>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 overflow-hidden" aria-hidden="true">
+      <p class="font-display tracking-tight leading-[0.9] text-[15vw] lg:text-[11.5rem] whitespace-nowrap outline-text select-none">buenos perros</p>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row gap-3 md:items-center md:justify-between text-xs text-forest-200/70">
+        <p>&copy; <span data-year></span> Buenos Perros. All rights reserved. &middot; [ABN: XX XXX XXX XXX]</p>
+        <p class="max-w-xl md:text-right">We acknowledge the Traditional Custodians of the lands across Sydney on which we walk, and pay our respects to Elders past and present.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MODAL: QUICK BOOKING (all pages) ===================== -->
+  <dialog id="book-modal" class="modal fixed inset-0 z-[70] items-center justify-center p-4 bg-forest-950/60 backdrop-blur-sm" aria-labelledby="book-modal-title">
+    <div class="modal-panel relative w-full max-w-lg max-h-[92vh] overflow-y-auto bg-white rounded-[1.75rem] pop-modal">
+      <div class="relative bg-forest-900 dots-light text-white px-6 sm:px-8 pt-7 pb-6 rounded-t-[1.5rem] border-b-[3px] border-forest-950">
+        <button type="button" data-modal-close class="absolute top-4 right-4 grid place-items-center w-10 h-10 rounded-xl bg-white/10 hover:bg-white/20 transition-all duration-300" aria-label="Close booking window"><i data-lucide="x"></i></button>
+        <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-amber-300"><i data-lucide="sparkles" class="!w-4 !h-4"></i>Free &middot; No obligation</span>
+        <h2 id="book-modal-title" class="mt-2 text-2xl font-extrabold">Book a Free Meet &amp; Greet</h2>
+        <p class="mt-1 text-sm text-forest-100/90">We'll pop round, meet your dog and plan the right walk together.</p>
+      </div>
+
+      <form id="book-form" class="px-6 sm:px-8 py-6 space-y-4" novalidate>
+        <!-- TODO: connect to your backend / form service (e.g. form endpoint) before launch -->
+        <div>
+          <label for="bk-name" class="block text-sm font-semibold text-forest-900">Your name</label>
+          <input id="bk-name" name="name" type="text" required autocomplete="name" placeholder="e.g. Sam Taylor" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+        </div>
+        <div>
+          <label for="bk-phone" class="block text-sm font-semibold text-forest-900">Australian phone</label>
+          <input id="bk-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="04XX XXX XXX" pattern="^(\+?61|0)[2-478]([ -]?[0-9]){8}$" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300" aria-describedby="bk-phone-hint">
+          <p id="bk-phone-hint" class="mt-1 text-xs text-slate-500">Mobile (04XX XXX XXX) or landline with area code.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label for="bk-breed" class="block text-sm font-semibold text-forest-900">Dog's breed</label>
+            <input id="bk-breed" name="breed" type="text" required placeholder="e.g. Kelpie x" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+          </div>
+          <div>
+            <label for="bk-suburb" class="block text-sm font-semibold text-forest-900">Suburb</label>
+            <input id="bk-suburb" name="suburb" type="text" required autocomplete="address-level2" placeholder="e.g. Marrickville" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+          </div>
+        </div>
+        <p id="book-error" class="hidden text-sm font-medium text-terracotta-600" role="alert">Please fill in every field with a valid Australian phone number.</p>
+        <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full pop-sm bg-zest-300 hover:bg-zest-400 text-forest-950 font-semibold transition-all duration-300">
+          <i data-lucide="send" class="!w-4 !h-4"></i>Request my Meet &amp; Greet
+        </button>
+        <p class="text-xs text-center text-slate-500">We'll only use your details to arrange your visit.</p>
+      </form>
+
+      <div id="book-success" class="hidden px-6 sm:px-8 py-10 text-center" aria-live="polite">
+        <span class="mx-auto grid place-items-center w-16 h-16 rounded-full bg-sun-400 border-[3px] border-forest-950 text-forest-950"><i data-lucide="circle-check" class="!w-8 !h-8"></i></span>
+        <h3 class="mt-4 text-xl font-extrabold text-forest-900">Thanks, <span id="book-success-name">mate</span>!</h3>
+        <p class="mt-2 text-slate-600">Your Meet &amp; Greet request is in. We'll give you a call within [1 business day] to lock in a time.</p>
+        <button type="button" data-modal-close class="mt-6 inline-flex items-center gap-2 px-6 py-3 rounded-full pop-sm bg-forest-800 hover:bg-forest-900 text-white font-semibold transition-all duration-300">Done</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===================== CORE SCRIPT: nav, modals, booking ===================== -->
+  <script>
+  (function () {
+    'use strict';
+
+    /* ---------- Icons ---------- */
+    function renderIcons() { if (window.lucide) { window.lucide.createIcons(); } }
+
+    /* ---------- Footer year ---------- */
+    document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+
+    /* ---------- Mobile menu ---------- */
+    var toggle = document.getElementById('menu-toggle');
+    var menu = document.getElementById('mobile-menu');
+    function setMenu(open) {
+      if (!toggle || !menu) return;
+      menu.classList.toggle('hidden', !open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      toggle.querySelector('.icon-open').classList.toggle('hidden', open);
+      toggle.querySelector('.icon-close').classList.toggle('hidden', !open);
+    }
+    if (toggle) {
+      toggle.addEventListener('click', function () { setMenu(toggle.getAttribute('aria-expanded') !== 'true'); });
+      window.addEventListener('resize', function () { if (window.innerWidth >= 1024) setMenu(false); });
+    }
+
+    /* ---------- Accessible modal system ---------- */
+    var activeModal = null;
+    var lastTrigger = null;
+    function openModal(id, trigger) {
+      var modal = document.getElementById(id);
+      if (!modal || typeof modal.showModal !== 'function' || modal === activeModal) return;
+      if (activeModal) {
+        closeModal(false);
+      } else {
+        lastTrigger = trigger || document.activeElement;
+      }
+      setMenu(false);
+      modal.showModal();
+      document.body.classList.add('overflow-hidden');
+      activeModal = modal;
+      requestAnimationFrame(function () {
+        if (!modal.open) return;
+        var first = modal.querySelector('input:not([type="hidden"]), select, textarea') || modal.querySelector('[data-modal-close]');
+        if (first) first.focus();
+      });
+    }
+
+    function closeModal(restoreFocus) {
+      if (!activeModal || !activeModal.open) return;
+      var modal = activeModal;
+      activeModal = null;
+      modal.close();
+      document.body.classList.remove('overflow-hidden');
+      if (modal.id === 'book-modal') resetBooking();
+      if (restoreFocus !== false && lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus();
+    }
+
+    // Open / close via delegation
+    document.addEventListener('click', function (e) {
+      var opener = e.target.closest('[data-modal-open]');
+      if (opener) {
+        e.preventDefault();
+        var id = opener.getAttribute('data-modal-open');
+        if (id === 'service-modal' && typeof window.fillServiceModal === 'function') {
+          window.fillServiceModal(opener.getAttribute('data-service'));
+        }
+        openModal(id, opener);
+        return;
+      }
+      if (e.target.closest('[data-modal-close]')) { closeModal(); }
+    });
+
+    // Native dialogs handle backdrop clicks and Escape.
+        document.querySelectorAll('.modal').forEach(function (modal) {
+      modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+      modal.addEventListener('cancel', function (e) { e.preventDefault(); closeModal(); });
+    });
+
+    // Native dialogs manage keyboard focus.
+    document.addEventListener('keydown', function (e) {
+      if (activeModal && e.key === 'Escape') {
+        e.preventDefault();
+        closeModal();
+        return;
+      }
+      if (!activeModal && e.key === 'Escape' && toggle && toggle.getAttribute('aria-expanded') === 'true') {
+        setMenu(false);
+        toggle.focus();
+      }
+    });
+
+    /* ---------- Quick booking form ---------- */
+    var bookForm = document.getElementById('book-form');
+    var bookSuccess = document.getElementById('book-success');
+    var bookError = document.getElementById('book-error');
+
+    function resetBooking() {
+      if (!bookForm) return;
+      if (!bookSuccess.classList.contains('hidden')) {
+        bookForm.reset();
+        bookForm.classList.remove('hidden');
+        bookSuccess.classList.add('hidden');
+      }
+      bookError.classList.add('hidden');
+    }
+
+    if (bookForm) {
+      bookForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var phone = bookForm.elements.phone;
+        phone.value = phone.value.trim();
+        if (!bookForm.checkValidity()) {
+          bookError.classList.remove('hidden');
+          var invalid = bookForm.querySelector(':invalid');
+          if (invalid) invalid.focus();
+          return;
+        }
+        bookError.classList.add('hidden');
+        // TODO: send data to your backend / form service here (fetch POST).
+        var firstName = bookForm.elements.name.value.trim().split(/\s+/)[0] || 'mate';
+        document.getElementById('book-success-name').textContent = firstName;
+        bookForm.classList.add('hidden');
+        bookSuccess.classList.remove('hidden');
+        bookSuccess.querySelector('button').focus();
+        if (window.BP && window.BP.pawBurst) window.BP.pawBurst();
+      });
+    }
+
+    window.BP = Object.assign(window.BP || {}, { openModal: openModal, closeModal: closeModal, renderIcons: renderIcons });
+    renderIcons();
+  })();
+  </script>
+
+  <!-- ===================== LIVE AVAILABILITY STATUS (Sydney time) ===================== -->
+  <script>
+  (function () {
+    'use strict';
+    // EDIT: your real operating hours (24h, Sydney local time). null = closed.
+    var HOURS = { 0: null, 1: [6.5, 18.5], 2: [6.5, 18.5], 3: [6.5, 18.5], 4: [6.5, 18.5], 5: [6.5, 18.5], 6: [7, 12] };
+    // EDIT: are you currently accepting new clients?
+    var ACCEPTING_NEW_CLIENTS = true;
+
+    var parts = new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Sydney', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date());
+    var get = function (t) { var p = parts.find(function (x) { return x.type === t; }); return p ? p.value : ''; };
+    var dayIdx = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 }[get('weekday')];
+    var hour = (parseInt(get('hour'), 10) % 24) + parseInt(get('minute'), 10) / 60;
+    var today = HOURS[dayIdx];
+    var open = !!today && hour >= today[0] && hour < today[1];
+
+    var dot = document.getElementById('status-dot');
+    var label = document.getElementById('status-label');
+    var time = document.getElementById('status-time');
+    var intake = document.getElementById('status-intake');
+    if (!dot) return;
+
+    dot.className = 'relative flex w-3 h-3';
+    dot.innerHTML = open
+      ? '<span class="absolute inline-flex h-full w-full rounded-full bg-forest-400 opacity-75 animate-ping"></span><span class="relative inline-flex rounded-full w-3 h-3 bg-forest-500"></span>'
+      : '<span class="relative inline-flex rounded-full w-3 h-3 bg-amber-500"></span>';
+    label.textContent = open ? 'Walkers out now – we’re open' : 'Currently closed – enquiries still welcome';
+    time.textContent = 'Sydney time: ' + new Intl.DateTimeFormat('en-AU', { timeZone: 'Australia/Sydney', weekday: 'long', hour: 'numeric', minute: '2-digit' }).format(new Date());
+    intake.textContent = ACCEPTING_NEW_CLIENTS ? 'Accepting new clients – limited spots available' : 'Waitlist only for new clients right now';
+    intake.className = ACCEPTING_NEW_CLIENTS ? 'text-sm font-semibold text-forest-700' : 'text-sm font-semibold text-amber-700';
+  })();
+  </script>
+
+  <!-- ===================== CONTACT FORM ===================== -->
+  <script>
+  (function () {
+    'use strict';
+    var form = document.getElementById('contact-form');
+    if (!form) return;
+    var err = document.getElementById('contact-error');
+    var ok = document.getElementById('contact-success');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!form.checkValidity()) {
+        err.classList.remove('hidden');
+        var bad = form.querySelector(':invalid');
+        if (bad) bad.focus();
+        return;
+      }
+      err.classList.add('hidden');
+      // TODO: POST form data to your backend / form service here.
+      document.getElementById('contact-success-name').textContent = form.elements.owner.value.trim().split(/\s+/)[0];
+      form.classList.add('hidden');
+      ok.classList.remove('hidden');
+      ok.focus();
+      if (window.BP && window.BP.pawBurst) window.BP.pawBurst();
+    });
+    document.getElementById('contact-reset').addEventListener('click', function () {
+      form.reset();
+      ok.classList.add('hidden');
+      form.classList.remove('hidden');
+      form.elements.owner.focus();
+    });
+  })();
+  </script>
+
+  <!-- ===================== FX: scroll reveal + paw confetti ===================== -->
+  <script>
+  (function () {
+    'use strict';
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    window.BP = window.BP || {};
+    window.BP.pawBurst = function (x, y) {
+      if (reduce) return;
+      x = x == null ? window.innerWidth / 2 : x;
+      y = y == null ? window.innerHeight / 2 : y;
+      var glyphs = ['🐾', '🦴', '⭐', '💛'];
+      for (var i = 0; i < 18; i++) {
+        var s = document.createElement('span');
+        s.className = 'paw-burst';
+        s.setAttribute('aria-hidden', 'true');
+        s.textContent = glyphs[i % glyphs.length];
+        var ang = (Math.PI * 2 * i) / 18 + Math.random() * 0.4;
+        var dist = 120 + Math.random() * 160;
+        s.style.left = x + 'px';
+        s.style.top = y + 'px';
+        s.style.setProperty('--dx', Math.cos(ang) * dist + 'px');
+        s.style.setProperty('--dy', Math.sin(ang) * dist + 'px');
+        s.style.setProperty('--rot', (Math.random() * 360 - 180) + 'deg');
+        document.body.appendChild(s);
+        setTimeout(function (el) { el.remove(); }, 1300, s);
+      }
+    };
+
+    if (reduce || !('IntersectionObserver' in window)) return;
+    var els = document.querySelectorAll('main .pop, main h2, main .tilt-grid > *');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target;
+        var idx = el.parentElement ? Math.min(Array.prototype.indexOf.call(el.parentElement.children, el), 5) : 0;
+        el.style.transitionDelay = (idx * 90) + 'ms';
+        el.classList.add('in');
+        io.unobserve(el);
+        setTimeout(function () { el.classList.remove('reveal', 'in'); el.style.transitionDelay = ''; }, 800 + idx * 90);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+  })();
+  </script>
+</body>
+</html>

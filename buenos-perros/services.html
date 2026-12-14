@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en-AU" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Buenos Perros Sydney</title>
+  <meta name="description" content="Dog walking groups and solo walks, pet sitting, and animal feeding in Sydney. Contact Buenos Perros for more information.">
+  <meta name="theme-color" content="#17332a">
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/site.css">
+
+  <!-- Lucide Icons (CDN) -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="bg-cream-50 text-slate-700 antialiased overflow-x-hidden">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[100] focus:bg-forest-900 focus:text-white focus:px-4 focus:py-2 focus:rounded-lg">Skip to content</a>
+
+  <!-- ===================== GLOBAL NAVBAR ===================== -->
+  <header class="sticky top-0 z-50 bg-cream-50/90 backdrop-blur-md border-b-[3px] border-forest-950">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 lg:h-20 flex items-center justify-between" aria-label="Main navigation">
+      <a href="index.html" class="flex items-center gap-2.5 group" aria-label="Buenos Perros – home">
+        <span class="grid place-items-center w-10 h-10 rounded-2xl bg-sun-400 text-forest-950 border-2 border-forest-950 shadow-[3px_3px_0_0_#0d1f19] -rotate-6 group-hover:rotate-6 transition-all duration-300"><i data-lucide="dog"></i></span>
+        <span class="leading-tight">
+          <span class="block font-display text-2xl text-forest-950 leading-none">Buenos Perros</span>
+          <span class="block text-[11px] font-medium text-slate-500 uppercase tracking-wider">Sydney Dog Walking</span>
+        </span>
+      </a>
+
+      <ul class="hidden lg:flex items-center gap-1">
+        <li><a href="index.html" class="inline-block px-4 py-2 rounded-full text-sm font-bold text-forest-900 border-2 border-transparent hover:border-forest-950 hover:bg-mint-200 hover:rotate-2 transition-all duration-300">Home</a></li><li><a href="about.html" class="inline-block px-4 py-2 rounded-full text-sm font-bold text-forest-900 border-2 border-transparent hover:border-forest-950 hover:bg-mint-200 hover:rotate-2 transition-all duration-300">About</a></li><li><a href="services.html" class="active inline-block px-4 py-2 rounded-full text-sm font-extrabold text-forest-950 bg-sun-400 border-2 border-forest-950 -rotate-2" aria-current="page">Services</a></li><li><a href="areas.html" class="inline-block px-4 py-2 rounded-full text-sm font-bold text-forest-900 border-2 border-transparent hover:border-forest-950 hover:bg-mint-200 hover:rotate-2 transition-all duration-300">Areas &amp; FAQ</a></li><li><a href="contact.html" class="inline-block px-4 py-2 rounded-full text-sm font-bold text-forest-900 border-2 border-transparent hover:border-forest-950 hover:bg-mint-200 hover:rotate-2 transition-all duration-300">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-2">
+        <button type="button" data-modal-open="book-modal" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full pop-sm bg-zest-300 hover:bg-zest-400 text-forest-950 text-sm font-semibold transition-all duration-300">
+          <i data-lucide="calendar-check" class="!w-4 !h-4"></i>Book a Free Meet &amp; Greet
+        </button>
+        <button type="button" id="menu-toggle" class="lg:hidden grid place-items-center w-11 h-11 rounded-full text-forest-950 border-2 border-forest-950 bg-white hover:bg-sun-400 transition-all duration-300" aria-controls="mobile-menu" aria-expanded="false" aria-label="Open menu">
+          <i data-lucide="menu" class="icon-open"></i><i data-lucide="x" class="icon-close hidden"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="lg:hidden hidden border-t border-forest-100 bg-cream-50">
+      <ul class="max-w-7xl mx-auto px-4 py-4 space-y-1">
+        <li><a href="index.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-lg font-bold text-forest-900 hover:bg-mint-200 transition-all duration-300">Home<i data-lucide="chevron-right" class="text-slate-400"></i></a></li><li><a href="about.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-lg font-bold text-forest-900 hover:bg-mint-200 transition-all duration-300">About<i data-lucide="chevron-right" class="text-slate-400"></i></a></li><li><a href="services.html" class="active flex items-center justify-between px-4 py-3 rounded-2xl text-lg font-extrabold text-forest-950 bg-sun-400 border-2 border-forest-950" aria-current="page">Services<i data-lucide="paw-print" class="text-terracotta-500"></i></a></li><li><a href="areas.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-lg font-bold text-forest-900 hover:bg-mint-200 transition-all duration-300">Areas &amp; FAQ<i data-lucide="chevron-right" class="text-slate-400"></i></a></li><li><a href="contact.html" class="flex items-center justify-between px-4 py-3 rounded-2xl text-lg font-bold text-forest-900 hover:bg-mint-200 transition-all duration-300">Contact<i data-lucide="chevron-right" class="text-slate-400"></i></a></li>
+        <li class="pt-3">
+          <button type="button" data-modal-open="book-modal" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-full pop-sm bg-zest-300 hover:bg-zest-400 text-forest-950 font-semibold shadow-lg transition-all duration-300">
+            <i data-lucide="calendar-check"></i>Book a Free Meet &amp; Greet
+          </button>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Page header -->
+    <section class="relative overflow-hidden bg-mint-300 dots border-b-[3px] border-forest-950">
+      <i data-lucide="paw-print" class="absolute -left-6 bottom-4 !w-32 !h-32 text-forest-950/10 -rotate-12" aria-hidden="true"></i>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid lg:grid-cols-[1fr_auto] gap-10 items-center">
+        <div>
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-sun-400 text-forest-950 pop-sm -rotate-2 text-xs font-extrabold uppercase tracking-wider"><i data-lucide="footprints" class="!w-4 !h-4"></i>Services</span>
+          <h1 class="mt-6 text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[0.95] text-forest-950 max-w-4xl">Care that fits your pet.</h1>
+          <p class="mt-6 text-lg sm:text-xl font-medium text-forest-950/80 max-w-2xl">Explore our services and contact us for more information or to arrange a free Meet &amp; Greet.</p>
+        </div>
+        <div class="hidden lg:grid place-items-center w-56 h-56 rounded-full bg-white border-[3px] border-forest-950 shadow-[8px_8px_0_0_#0d1f19] floaty" style="--r:6deg" aria-hidden="true">
+          <i data-lucide="footprints" class="!w-24 !h-24 text-forest-900"></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service cards -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <div class="max-w-2xl">
+        <p class="inline-block px-3.5 py-1.5 rounded-full bg-terracotta-500 text-white text-xs font-extrabold uppercase tracking-wider -rotate-2 border-2 border-forest-950">Our services</p>
+        <h2 class="mt-2 mt-4 text-4xl sm:text-5xl font-extrabold text-forest-950 tracking-tight leading-[1.03]">Choose the right service for your pet</h2>
+        <p class="mt-4 text-slate-600">Not sure which fits? We'll recommend one at your free Meet &amp; Greet. Tap "View Protocol &amp; Details" to see exactly how each service works.</p>
+      </div>
+      <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <article class="group relative flex flex-col bg-white rounded-[1.75rem] pop overflow-hidden">
+          <div class="relative bg-sun-400 dots px-7 pt-7 pb-12 border-b-[3px] border-forest-950">
+            
+            <span class="grid place-items-center w-16 h-16 rounded-2xl bg-white border-[3px] border-forest-950 -rotate-6 group-hover:rotate-6 transition-transform duration-300"><i data-lucide="footprints" class="!w-8 !h-8 text-forest-950"></i></span>
+            <h3 class="mt-5 text-2xl font-extrabold text-forest-950">Dog Walking Solo</h3>
+          </div>
+          <div class="px-7 pb-7 -mt-6 flex flex-col flex-1">
+            <p class="mt-5 text-slate-600 text-sm leading-relaxed">Full one-on-one attention for dogs who love their human time, or who do best without other dogs around.</p>
+            <ul class="mt-5 space-y-2.5 text-sm font-medium text-forest-950 flex-1"><li class="flex gap-2"><span class="grid place-items-center w-5 h-5 mt-0.5 rounded-full bg-forest-950 text-sun-400"><i data-lucide="check" class="!w-3 !h-3"></i></span><span>30 or 60 minute options</span></li><li class="flex gap-2"><span class="grid place-items-center w-5 h-5 mt-0.5 rounded-full bg-forest-950 text-sun-400"><i data-lucide="check" class="!w-3 !h-3"></i></span><span>Loose-lead training reinforced</span></li><li class="flex gap-2"><span class="grid place-items-center w-5 h-5 mt-0.5 rounded-full bg-forest-950 text-sun-400"><i data-lucide="check" class="!w-3 !h-3"></i></span><span>Photo + walk update</span></li></ul>
+            <button type="button" data-modal-open="service-modal" data-service="solo" class="mt-7 inline-flex items-center justify-center gap-2 w-full px-5 py-3.5 rounded-full pop-sm bg-forest-900 hover:bg-forest-950 text-white font-bold">
+              View Protocol &amp; Details<i data-lucide="arrow-right" class="!w-4 !h-4"></i>
+            </button>
+          </div>
+        </article>
+        <article class="group relative flex flex-col bg-white rounded-[1.75rem] pop overflow-hidden">
+          <div class="relative bg-mint-300 dots px-7 pt-7 pb-12 border-b-[3px] border-forest-950">
+            <span class="absolute top-5 right-5 px-3 py-1.5 rounded-full bg-white pop-sm rotate-6 text-xs font-extrabold text-forest-950">Most social</span>
+            <span class="grid place-items-center w-16 h-16 rounded-2xl bg-white border-[3px] border-forest-950 -rotate-6 group-hover:rotate-6 transition-transform duration-300"><i data-lucide="users" class="!w-8 !h-8 text-forest-950"></i></span>
+            <h3 class="mt-5 text-2xl font-extrabold text-forest-950">Dog Walking Groups</h3>
+          </div>
+          <div class="px-7 pb-7 -mt-6 flex flex-col flex-1">
+            <p class="mt-5 text-slate-600 text-sm leading-relaxed">A social hour with a small, compatibility-matched crew. Big on sniffs, fun and good manners.</p>
+            <ul class="mt-5 space-y-2.5 text-sm font-medium text-forest-950 flex-1"><li class="flex gap-2"><span class="grid place-items-center w-5 h-5 mt-0.5 rounded-full bg-forest-950 text-sun-400"><i data-lucide="check" class="!w-3 !h-3"></i></span><span>Max [4] dogs per walker</span></li><li class="flex gap-2"><span class="grid place-items-center w-5 h-5 mt-0.5 rounded-full bg-forest-950 text-sun-400"><i data-lucide="check" class="!w-3 !h-3"></i></span><span>Temperament-matched groups</span></li><li class="flex gap-2"><span class="grid place-items-center w-5 h-5 mt-0.5 rounded-full bg-forest-950 text-sun-400"><i data-lucide="check" class="!w-3 !h-3"></i></span><span>Off-lead only with your consent</span></li></ul>
+            <button type="button" data-modal-open="service-modal" data-service="group" class="mt-7 inline-flex items-center justify-center gap-2 w-full px-5 py-3.5 rounded-full pop-sm bg-forest-900 hover:bg-forest-950 text-white font-bold">
+              View Protocol &amp; Details<i data-lucide="arrow-right" class="!w-4 !h-4"></i>
+            </button>
+          </div>
+        </article>
+        <article class="group relative flex flex-col bg-white rounded-[1.75rem] pop overflow-hidden">
+          <div class="relative bg-coral-300 dots px-7 pt-7 pb-12 border-b-[3px] border-forest-950">
+            
+            <span class="grid place-items-center w-16 h-16 rounded-2xl bg-white border-[3px] border-forest-950 -rotate-6 group-hover:rotate-6 transition-transform duration-300"><i data-lucide="heart-handshake" class="!w-8 !h-8 text-forest-950"></i></span>
+            <h3 class="mt-5 text-2xl font-extrabold text-forest-950">Pet Sitting</h3>
+          </div>
+          <div class="px-7 pb-7 -mt-6 flex flex-col flex-1">
+            <p class="mt-5 text-slate-600 text-sm leading-relaxed">Caring home visits for pets who need company, meals, and attention while you're away.</p>
+            <ul class="mt-5 space-y-2.5 text-sm font-medium text-forest-950 flex-1"><li class="flex gap-2"><span class="grid place-items-center w-5 h-5 mt-0.5 rounded-full bg-forest-950 text-sun-400"><i data-lucide="check" class="!w-3 !h-3"></i></span><span>Feeding and fresh water</span></li><li class="flex gap-2"><span class="grid place-items-center w-5 h-5 mt-0.5 rounded-full bg-forest-950 text-sun-400"><i data-lucide="check" class="!w-3 !h-3"></i></span><span>Companionship and play</span></li><li class="flex gap-2"><span class="grid place-items-center w-5 h-5 mt-0.5 rounded-full bg-forest-950 text-sun-400"><i data-lucide="check" class="!w-3 !h-3"></i></span><span>Photo + visit update</span></li></ul>
+            <button type="button" data-modal-open="service-modal" data-service="care" class="mt-7 inline-flex items-center justify-center gap-2 w-full px-5 py-3.5 rounded-full pop-sm bg-forest-900 hover:bg-forest-950 text-white font-bold">
+              View Protocol &amp; Details<i data-lucide="arrow-right" class="!w-4 !h-4"></i>
+            </button>
+          </div>
+        </article>
+        <article class="group relative flex flex-col bg-white rounded-[1.75rem] pop overflow-hidden">
+          <div class="relative bg-amber-300 dots px-7 pt-7 pb-12 border-b-[3px] border-forest-950">
+            <span class="grid place-items-center w-16 h-16 rounded-2xl bg-white border-[3px] border-forest-950 -rotate-6 group-hover:rotate-6 transition-transform duration-300"><i data-lucide="utensils" class="!w-8 !h-8 text-forest-950"></i></span>
+            <h3 class="mt-5 text-2xl font-extrabold text-forest-950">Feed Animals</h3>
+          </div>
+          <div class="px-7 pb-7 -mt-6 flex flex-col flex-1">
+            <p class="mt-5 text-slate-600 text-sm leading-relaxed">A reliable visit to feed your pets and refresh their water while you're out.</p>
+            <ul class="mt-5 space-y-2.5 text-sm font-medium text-forest-950 flex-1"><li class="flex gap-2"><span class="grid place-items-center w-5 h-5 mt-0.5 rounded-full bg-forest-950 text-sun-400"><i data-lucide="check" class="!w-3 !h-3"></i></span><span>Meals served to your instructions</span></li><li class="flex gap-2"><span class="grid place-items-center w-5 h-5 mt-0.5 rounded-full bg-forest-950 text-sun-400"><i data-lucide="check" class="!w-3 !h-3"></i></span><span>Fresh water and bowl check</span></li><li class="flex gap-2"><span class="grid place-items-center w-5 h-5 mt-0.5 rounded-full bg-forest-950 text-sun-400"><i data-lucide="check" class="!w-3 !h-3"></i></span><span>Photo + visit update</span></li></ul>
+            <button type="button" data-modal-open="service-modal" data-service="feed" class="mt-7 inline-flex items-center justify-center gap-2 w-full px-5 py-3.5 rounded-full pop-sm bg-forest-900 hover:bg-forest-950 text-white font-bold">
+              View Protocol &amp; Details<i data-lucide="arrow-right" class="!w-4 !h-4"></i>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Service enquiry -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="rounded-[2rem] bg-mint-200 dots border-[3px] border-forest-950 p-8 sm:p-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div class="max-w-2xl">
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-forest-950">Want more information?</h2>
+          <p class="mt-3 text-slate-700">Contact us and we will be happy to answer your questions about our services.</p>
+        </div>
+        <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full pop-sm bg-forest-900 hover:bg-forest-950 text-white font-bold">Contact us<i data-lucide="arrow-right" class="!w-4 !h-4"></i></a>
+      </div>
+    </section>
+    <!-- Requirements -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <div class="rounded-2xl bg-white pop p-8 sm:p-10 grid lg:grid-cols-[1fr_1.5fr] gap-10">
+        <div>
+          <span class="grid place-items-center w-14 h-14 rounded-2xl bg-amber-100 text-amber-700"><i data-lucide="syringe" class="!w-7 !h-7"></i></span>
+          <h2 class="mt-5 text-2xl sm:text-3xl font-extrabold text-forest-900">Before the first walk</h2>
+          <p class="mt-3 text-slate-600">To keep every dog safe, these requirements apply to all services. Exact details for each service are inside its "View Protocol &amp; Details" window.</p>
+        </div>
+        <ul class="grid sm:grid-cols-2 gap-4 text-sm">
+          <li class="rounded-2xl bg-cream-100 p-5"><p class="font-bold text-forest-900 flex items-center gap-2"><i data-lucide="shield-plus" class="text-forest-600"></i>Vaccinations</p><p class="mt-1.5 text-slate-600">Core vaccinations current (C3 minimum; C5 required for group walks).</p></li>
+          <li class="rounded-2xl bg-cream-100 p-5"><p class="font-bold text-forest-900 flex items-center gap-2"><i data-lucide="scan-line" class="text-forest-600"></i>Microchip &amp; registration</p><p class="mt-1.5 text-slate-600">Microchipped and registered on the NSW Pet Registry.</p></li>
+          <li class="rounded-2xl bg-cream-100 p-5"><p class="font-bold text-forest-900 flex items-center gap-2"><i data-lucide="bug-off" class="text-forest-600"></i>Parasite prevention</p><p class="mt-1.5 text-slate-600">Current flea, worm and tick prevention, including paralysis tick.</p></li>
+          <li class="rounded-2xl bg-cream-100 p-5"><p class="font-bold text-forest-900 flex items-center gap-2"><i data-lucide="clipboard-list" class="text-forest-600"></i>Paperwork</p><p class="mt-1.5 text-slate-600">Signed service agreement, vet details and an emergency contact.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CTA band -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+      <div class="relative overflow-hidden rounded-[2rem] bg-sun-400 dots pop px-8 pt-12 sm:px-14 lg:py-12">
+        <div class="relative grid lg:grid-cols-[1fr_auto] gap-6 items-center">
+          <div class="lg:pb-0">
+            <h2 class="text-4xl sm:text-5xl text-forest-950 leading-[1.02]">Let's meet your <span class="italic text-terracotta-600">best mate.</span></h2>
+            <p class="mt-3 text-lg font-medium text-forest-950/80 max-w-xl">A free Meet &amp; Greet at your place, no lock-in contracts, and a walk plan built around your dog.</p>
+            <div class="mt-7 flex flex-col sm:flex-row gap-4">
+              <button type="button" data-modal-open="book-modal" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full pop-sm bg-forest-950 hover:bg-forest-900 text-zest-300 font-extrabold">Book a Free Meet &amp; Greet<i data-lucide="arrow-up-right" class="!w-5 !h-5"></i></button>
+              <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full pop-sm bg-white hover:bg-cream-100 text-forest-950 font-extrabold">Make an enquiry</a>
+            </div>
+          </div>
+          <div class="w-64 sm:w-80 mx-auto lg:mx-0 lg:-mb-12 lg:-mt-4"><svg viewBox="0 0 420 340" class="w-full h-auto" role="img" aria-label="Illustration of a happy dog wagging its tail">
+              <ellipse cx="215" cy="322" rx="150" ry="12" fill="#0d1f19" opacity=".18"/>
+              <g class="tail">
+                <path d="M318 178 C352 160 364 120 344 92" stroke="#0d1f19" stroke-width="24" stroke-linecap="round" fill="none"/>
+                <path d="M318 178 C352 160 364 120 344 92" stroke="#f2b872" stroke-width="14" stroke-linecap="round" fill="none"/>
+              </g>
+              <rect x="282" y="208" width="32" height="107" rx="16" fill="#d99550" stroke="#0d1f19" stroke-width="5"/>
+              <rect x="150" y="208" width="32" height="107" rx="16" fill="#d99550" stroke="#0d1f19" stroke-width="5"/>
+              <rect x="110" y="148" width="220" height="102" rx="51" fill="#f2b872" stroke="#0d1f19" stroke-width="5"/>
+              <ellipse cx="220" cy="224" rx="55" ry="20" fill="#fff4e0"/>
+              <ellipse cx="272" cy="176" rx="28" ry="17" fill="#d99550"/>
+              <rect x="252" y="214" width="34" height="101" rx="17" fill="#f2b872" stroke="#0d1f19" stroke-width="5"/>
+              <rect x="120" y="214" width="34" height="101" rx="17" fill="#f2b872" stroke="#0d1f19" stroke-width="5"/>
+              <ellipse cx="137" cy="312" rx="22" ry="9" fill="#fff4e0" stroke="#0d1f19" stroke-width="5"/>
+              <ellipse cx="269" cy="312" rx="22" ry="9" fill="#fff4e0" stroke="#0d1f19" stroke-width="5"/>
+              <path d="M150 186 Q178 210 204 176" stroke="#0d1f19" stroke-width="22" stroke-linecap="round" fill="none"/>
+              <path d="M150 186 Q178 210 204 176" stroke="#3f7f60" stroke-width="12" stroke-linecap="round" fill="none"/>
+              <circle cx="125" cy="128" r="66" fill="#f2b872" stroke="#0d1f19" stroke-width="5"/>
+              <path d="M150 70 C196 62 206 132 180 168 C168 184 146 172 146 146 C146 120 140 96 150 70 Z" fill="#d99550" stroke="#0d1f19" stroke-width="5" stroke-linejoin="round"/>
+              <ellipse cx="80" cy="152" rx="44" ry="32" fill="#fff4e0" stroke="#0d1f19" stroke-width="5"/>
+              <path d="M74 172 C70 200 96 202 94 172 Z" fill="#ff7a8a" stroke="#0d1f19" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M58 164 Q78 180 100 164" stroke="#0d1f19" stroke-width="5" stroke-linecap="round" fill="none"/>
+              <ellipse cx="48" cy="140" rx="15" ry="11" fill="#0d1f19"/>
+              <ellipse cx="44" cy="136" rx="4" ry="3" fill="#fff" opacity=".7"/>
+              <g class="blink"><circle cx="110" cy="110" r="9" fill="#0d1f19"/><circle cx="113" cy="107" r="3" fill="#fff"/></g>
+              <ellipse cx="138" cy="150" rx="11" ry="6" fill="#ff9e8a" opacity=".75"/>
+              <circle cx="178" cy="206" r="12" fill="#ffd15c" stroke="#0d1f19" stroke-width="4"/>
+            </svg></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== GLOBAL FOOTER ===================== -->
+  <footer class="relative bg-forest-950 dots-light text-forest-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="lg:col-span-1">
+        <a href="index.html" class="flex items-center gap-2.5">
+          <span class="grid place-items-center w-10 h-10 rounded-2xl bg-sun-400 text-forest-950 border-2 border-forest-950 -rotate-6"><i data-lucide="dog"></i></span>
+          <span class="font-display text-white text-2xl">Buenos Perros</span>
+        </a>
+        <p class="mt-4 text-sm text-forest-200/80 leading-relaxed">Positive, safety-first dog walking for Sydney neighbourhoods. Police-checked, Pet First Aid trained and heat-aware all year round.</p>
+      </div>
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-wider text-white">Explore</h2>
+        <ul class="mt-4 space-y-2.5 text-sm">
+          <li><a href="index.html" class="hover:text-amber-300 transition-all duration-300">Home</a></li>
+          <li><a href="about.html" class="hover:text-amber-300 transition-all duration-300">About &amp; Safety</a></li>
+          <li><a href="services.html" class="hover:text-amber-300 transition-all duration-300">Services</a></li>
+          <li><a href="areas.html" class="hover:text-amber-300 transition-all duration-300">Service Areas &amp; FAQ</a></li>
+          <li><a href="contact.html" class="hover:text-amber-300 transition-all duration-300">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-wider text-white">Get in touch</h2>
+        <ul class="mt-4 space-y-3 text-sm">
+          <!-- EDIT: replace placeholder phone / email -->
+          <li class="flex items-center gap-2.5"><i data-lucide="phone" class="!w-4 !h-4 text-amber-300"></i><a href="tel:0431379641" class="hover:text-amber-300 transition-all duration-300">[0431-379-641]</a></li>
+          <li class="flex items-center gap-2.5"><i data-lucide="mail" class="!w-4 !h-4 text-amber-300"></i><a href="mailto:hello@example.com" class="hover:text-amber-300 transition-all duration-300">[EMAIL: hello@yourdomain.com.au]</a></li>
+          <li class="flex items-center gap-2.5"><i data-lucide="map-pin" class="!w-4 !h-4 text-amber-300"></i><span>[Base suburb], Sydney NSW</span></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-wider text-white">Ready when you are</h2>
+        <p class="mt-4 text-sm text-forest-200/80">Start with a free, no-obligation Meet &amp; Greet at your place.</p>
+        <button type="button" data-modal-open="book-modal" class="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-sun-400 hover:bg-sun-300 text-forest-950 text-sm font-extrabold border-2 border-forest-950 shadow-[3px_3px_0_0_#ffb59a] transition-all duration-300">
+          Book a Free Meet &amp; Greet<i data-lucide="arrow-right" class="!w-4 !h-4"></i>
+        </button>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 overflow-hidden" aria-hidden="true">
+      <p class="font-display tracking-tight leading-[0.9] text-[15vw] lg:text-[11.5rem] whitespace-nowrap outline-text select-none">buenos perros</p>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col md:flex-row gap-3 md:items-center md:justify-between text-xs text-forest-200/70">
+        <p>&copy; <span data-year></span> Buenos Perros. All rights reserved. &middot; [ABN: XX XXX XXX XXX]</p>
+        <p class="max-w-xl md:text-right">We acknowledge the Traditional Custodians of the lands across Sydney on which we walk, and pay our respects to Elders past and present.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MODAL: QUICK BOOKING (all pages) ===================== -->
+  <dialog id="book-modal" class="modal fixed inset-0 z-[70] items-center justify-center p-4 bg-forest-950/60 backdrop-blur-sm" aria-labelledby="book-modal-title">
+    <div class="modal-panel relative w-full max-w-lg max-h-[92vh] overflow-y-auto bg-white rounded-[1.75rem] pop-modal">
+      <div class="relative bg-forest-900 dots-light text-white px-6 sm:px-8 pt-7 pb-6 rounded-t-[1.5rem] border-b-[3px] border-forest-950">
+        <button type="button" data-modal-close class="absolute top-4 right-4 grid place-items-center w-10 h-10 rounded-xl bg-white/10 hover:bg-white/20 transition-all duration-300" aria-label="Close booking window"><i data-lucide="x"></i></button>
+        <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-amber-300"><i data-lucide="sparkles" class="!w-4 !h-4"></i>Free &middot; No obligation</span>
+        <h2 id="book-modal-title" class="mt-2 text-2xl font-extrabold">Book a Free Meet &amp; Greet</h2>
+        <p class="mt-1 text-sm text-forest-100/90">We'll pop round, meet your dog and plan the right walk together.</p>
+      </div>
+
+      <form id="book-form" class="px-6 sm:px-8 py-6 space-y-4" novalidate>
+        <!-- TODO: connect to your backend / form service (e.g. form endpoint) before launch -->
+        <div>
+          <label for="bk-name" class="block text-sm font-semibold text-forest-900">Your name</label>
+          <input id="bk-name" name="name" type="text" required autocomplete="name" placeholder="e.g. Sam Taylor" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+        </div>
+        <div>
+          <label for="bk-phone" class="block text-sm font-semibold text-forest-900">Australian phone</label>
+          <input id="bk-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="04XX XXX XXX" pattern="^(\+?61|0)[2-478]([ -]?[0-9]){8}$" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300" aria-describedby="bk-phone-hint">
+          <p id="bk-phone-hint" class="mt-1 text-xs text-slate-500">Mobile (04XX XXX XXX) or landline with area code.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label for="bk-breed" class="block text-sm font-semibold text-forest-900">Dog's breed</label>
+            <input id="bk-breed" name="breed" type="text" required placeholder="e.g. Kelpie x" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+          </div>
+          <div>
+            <label for="bk-suburb" class="block text-sm font-semibold text-forest-900">Suburb</label>
+            <input id="bk-suburb" name="suburb" type="text" required autocomplete="address-level2" placeholder="e.g. Marrickville" class="mt-1.5 w-full rounded-xl border-2 border-forest-950 bg-white px-4 py-3 focus:outline-none focus:ring-2 focus:ring-forest-500 focus:border-transparent transition-all duration-300">
+          </div>
+        </div>
+        <p id="book-error" class="hidden text-sm font-medium text-terracotta-600" role="alert">Please fill in every field with a valid Australian phone number.</p>
+        <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full pop-sm bg-zest-300 hover:bg-zest-400 text-forest-950 font-semibold transition-all duration-300">
+          <i data-lucide="send" class="!w-4 !h-4"></i>Request my Meet &amp; Greet
+        </button>
+        <p class="text-xs text-center text-slate-500">We'll only use your details to arrange your visit.</p>
+      </form>
+
+      <div id="book-success" class="hidden px-6 sm:px-8 py-10 text-center" aria-live="polite">
+        <span class="mx-auto grid place-items-center w-16 h-16 rounded-full bg-sun-400 border-[3px] border-forest-950 text-forest-950"><i data-lucide="circle-check" class="!w-8 !h-8"></i></span>
+        <h3 class="mt-4 text-xl font-extrabold text-forest-900">Thanks, <span id="book-success-name">mate</span>!</h3>
+        <p class="mt-2 text-slate-600">Your Meet &amp; Greet request is in. We'll give you a call within [1 business day] to lock in a time.</p>
+        <button type="button" data-modal-close class="mt-6 inline-flex items-center gap-2 px-6 py-3 rounded-full pop-sm bg-forest-800 hover:bg-forest-900 text-white font-semibold transition-all duration-300">Done</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===================== MODAL: SERVICE PROTOCOL & DETAILS ===================== -->
+  <dialog id="service-modal" class="modal fixed inset-0 z-[70] items-center justify-center p-4 bg-forest-950/60 backdrop-blur-sm" aria-labelledby="service-modal-title">
+    <div class="modal-panel relative w-full max-w-2xl max-h-[92vh] overflow-y-auto bg-white rounded-[1.75rem] pop-modal">
+      <div class="sticky top-0 z-10 flex items-start justify-between gap-4 bg-white/95 backdrop-blur px-6 sm:px-8 pt-6 pb-4 border-b border-slate-100">
+        <div class="flex items-center gap-3">
+          <span id="service-modal-icon" class="grid place-items-center w-12 h-12 rounded-xl bg-forest-100 text-forest-700"></span>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-terracotta-500">Protocol &amp; details</p>
+            <h2 id="service-modal-title" class="text-xl sm:text-2xl font-extrabold text-forest-900">Service</h2>
+          </div>
+        </div>
+        <button type="button" data-modal-close class="grid place-items-center w-10 h-10 rounded-xl hover:bg-slate-100 text-slate-600 transition-all duration-300" aria-label="Close service details"><i data-lucide="x"></i></button>
+      </div>
+      <div id="service-modal-body" class="px-6 sm:px-8 py-6"></div>
+      <div class="px-6 sm:px-8 pb-7 flex flex-col sm:flex-row gap-3">
+        <button type="button" data-modal-open="book-modal" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full pop-sm bg-zest-300 hover:bg-zest-400 text-forest-950 font-semibold transition-all duration-300"><i data-lucide="calendar-check" class="!w-4 !h-4"></i>Book a Free Meet &amp; Greet</button>
+        <button type="button" data-modal-close class="flex-1 px-6 py-3.5 rounded-full pop-sm bg-white hover:bg-cream-100 font-semibold text-slate-700 transition-all duration-300">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===================== CORE SCRIPT: nav, modals, booking ===================== -->
+  <script>
+  (function () {
+    'use strict';
+
+    /* ---------- Icons ---------- */
+    function renderIcons() { if (window.lucide) { window.lucide.createIcons(); } }
+
+    /* ---------- Footer year ---------- */
+    document.querySelectorAll('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+
+    /* ---------- Mobile menu ---------- */
+    var toggle = document.getElementById('menu-toggle');
+    var menu = document.getElementById('mobile-menu');
+    function setMenu(open) {
+      if (!toggle || !menu) return;
+      menu.classList.toggle('hidden', !open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      toggle.querySelector('.icon-open').classList.toggle('hidden', open);
+      toggle.querySelector('.icon-close').classList.toggle('hidden', !open);
+    }
+    if (toggle) {
+      toggle.addEventListener('click', function () { setMenu(toggle.getAttribute('aria-expanded') !== 'true'); });
+      window.addEventListener('resize', function () { if (window.innerWidth >= 1024) setMenu(false); });
+    }
+
+    /* ---------- Accessible modal system ---------- */
+    var activeModal = null;
+    var lastTrigger = null;
+    function openModal(id, trigger) {
+      var modal = document.getElementById(id);
+      if (!modal || typeof modal.showModal !== 'function' || modal === activeModal) return;
+      if (activeModal) {
+        closeModal(false);
+      } else {
+        lastTrigger = trigger || document.activeElement;
+      }
+      setMenu(false);
+      modal.showModal();
+      document.body.classList.add('overflow-hidden');
+      activeModal = modal;
+      requestAnimationFrame(function () {
+        if (!modal.open) return;
+        var first = modal.querySelector('input:not([type="hidden"]), select, textarea') || modal.querySelector('[data-modal-close]');
+        if (first) first.focus();
+      });
+    }
+
+    function closeModal(restoreFocus) {
+      if (!activeModal || !activeModal.open) return;
+      var modal = activeModal;
+      activeModal = null;
+      modal.close();
+      document.body.classList.remove('overflow-hidden');
+      if (modal.id === 'book-modal') resetBooking();
+      if (restoreFocus !== false && lastTrigger && typeof lastTrigger.focus === 'function') lastTrigger.focus();
+    }
+
+    // Open / close via delegation
+    document.addEventListener('click', function (e) {
+      var opener = e.target.closest('[data-modal-open]');
+      if (opener) {
+        e.preventDefault();
+        var id = opener.getAttribute('data-modal-open');
+        if (id === 'service-modal' && typeof window.fillServiceModal === 'function') {
+          window.fillServiceModal(opener.getAttribute('data-service'));
+        }
+        openModal(id, opener);
+        return;
+      }
+      if (e.target.closest('[data-modal-close]')) { closeModal(); }
+    });
+
+    // Native dialogs handle backdrop clicks and Escape.
+        document.querySelectorAll('.modal').forEach(function (modal) {
+      modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+      modal.addEventListener('cancel', function (e) { e.preventDefault(); closeModal(); });
+    });
+
+    // Native dialogs manage keyboard focus.
+    document.addEventListener('keydown', function (e) {
+      if (activeModal && e.key === 'Escape') {
+        e.preventDefault();
+        closeModal();
+        return;
+      }
+      if (!activeModal && e.key === 'Escape' && toggle && toggle.getAttribute('aria-expanded') === 'true') {
+        setMenu(false);
+        toggle.focus();
+      }
+    });
+
+    /* ---------- Quick booking form ---------- */
+    var bookForm = document.getElementById('book-form');
+    var bookSuccess = document.getElementById('book-success');
+    var bookError = document.getElementById('book-error');
+
+    function resetBooking() {
+      if (!bookForm) return;
+      if (!bookSuccess.classList.contains('hidden')) {
+        bookForm.reset();
+        bookForm.classList.remove('hidden');
+        bookSuccess.classList.add('hidden');
+      }
+      bookError.classList.add('hidden');
+    }
+
+    if (bookForm) {
+      bookForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var phone = bookForm.elements.phone;
+        phone.value = phone.value.trim();
+        if (!bookForm.checkValidity()) {
+          bookError.classList.remove('hidden');
+          var invalid = bookForm.querySelector(':invalid');
+          if (invalid) invalid.focus();
+          return;
+        }
+        bookError.classList.add('hidden');
+        // TODO: send data to your backend / form service here (fetch POST).
+        var firstName = bookForm.elements.name.value.trim().split(/\s+/)[0] || 'mate';
+        document.getElementById('book-success-name').textContent = firstName;
+        bookForm.classList.add('hidden');
+        bookSuccess.classList.remove('hidden');
+        bookSuccess.querySelector('button').focus();
+        if (window.BP && window.BP.pawBurst) window.BP.pawBurst();
+      });
+    }
+
+    window.BP = Object.assign(window.BP || {}, { openModal: openModal, closeModal: closeModal, renderIcons: renderIcons });
+    renderIcons();
+  })();
+  </script>
+
+  <!-- ===================== SERVICE DETAILS DATA + RENDERER ===================== -->
+  <script>
+  (function () {
+    'use strict';
+    var SERVICES = {
+      solo: {
+        title: 'Dog Walking Solo',
+        icon: 'footprints',
+        meta: [['clock', '30 or 60 minutes'], ['user', 'Just your dog']],
+        intro: 'One-on-one, on-lead walks built around your dog’s pace, energy and training goals. Ideal for reactive, anxious, strong or very social dogs who do best with full attention.',
+        steps: [
+          ['Arrival & secure entry', 'We let ourselves in using the agreed key or lockbox method and check doors and gates are closed behind us.'],
+          ['Wellbeing check', 'Quick look at mood, water bowl, and any notes you’ve left for the day.'],
+          ['Gear check', 'Harness fit, ID tag, lead and poo bags checked. Water and a collapsible bowl packed.'],
+          ['Warm-up sniff', 'About 5 minutes of slow, sniff-led walking so your dog can settle and decompress.'],
+          ['Main walk', 'Pre-agreed route, adjusted for weather. Loose-lead skills reinforced with treats or praise (with your permission).'],
+          ['Cool-down & home', 'Slower finish, paws wiped, fresh water topped up, home locked and checked.'],
+          ['Walk update', 'You get a photo and short note: route, toilet stops, mood and anything worth knowing.']
+        ],
+        vaccination: [
+          'Core vaccinations up to date (C3 minimum; C5 recommended).',
+          'Microchipped and registered on the NSW Pet Registry.',
+          'Current flea, tick (including paralysis tick) and worming prevention.',
+          'Free Meet & Greet completed before the first walk.'
+        ],
+        includes: [
+          'One-on-one attention for the full booked time',
+          'Water and bowl on every walk',
+          'Positive reinforcement training cues agreed with you',
+          'Photo + written walk update',
+          'Heat-safe route planning in summer',
+          'Poo pick-up, always'
+        ]
+      },
+      group: {
+        title: 'Dog Walking Groups',
+        icon: 'users',
+        meta: [['clock', '60 minutes'], ['users', 'Max [4] dogs']],
+        intro: 'A social walk with a small, hand-picked group of compatible dogs. Groups are matched on size, energy and play style after a temperament check.',
+        steps: [
+          ['Compatibility check', 'Before joining, your dog does a solo walk so we can assess lead manners, recall and social style.'],
+          ['Pick-up loop', 'Dogs are collected in a planned order [by vehicle / on foot – confirm], with a quick wellbeing check at each home.'],
+          ['Group settle-in', 'Calm on-lead introduction away from distractions before the main walk.'],
+          ['Main walk', 'On-lead in public areas as required in NSW. Off-lead play only in designated off-leash areas, only with your written consent and reliable recall.'],
+          ['Water & shade breaks', 'Regular breaks; each dog has access to clean water.'],
+          ['Drop-off', 'Paws wiped, water topped up, home secured.'],
+          ['Walk update', 'Group photo plus individual notes for your dog.']
+        ],
+        vaccination: [
+          'C5 vaccination required (includes canine cough protection).',
+          'Microchipped and registered on the NSW Pet Registry.',
+          'Current flea, tick (including paralysis tick) and worming prevention.',
+          'Desexed if over [6] months, or by individual assessment.',
+          'Passed our solo-walk compatibility check.'
+        ],
+        includes: [
+          'Socialisation with a stable, matched group',
+          'Group size capped at [4] dogs per walker',
+          'Water, shade breaks and heat-safe timing',
+          'Photo + written walk update',
+          'Poo pick-up, always'
+        ]
+      },
+      care: {
+        title: 'Pet Sitting',
+        icon: 'heart-handshake',
+        meta: [['clock', 'Home visits'], ['user', 'One-on-one care']],
+        intro: 'Attentive home visits for pets who need company, meals, and care while you are away.',
+        steps: [
+          ['Arrival & greeting', 'We enter using the agreed access method and check that doors and gates are secure.'],
+          ['Routine check', 'We review your care notes, check how your pet is doing, and make sure fresh water is available.'],
+          ['Meals & care', 'Food is served according to your written instructions, with any agreed care routine followed.'],
+          ['Company & comfort', 'We spend time with your pet through calm companionship, play, or cuddles, as they prefer.'],
+          ['Settle & secure', 'We leave your pet comfortable, tidy the feeding area, and secure the home.'],
+          ['Visit update', 'You receive a photo and a note about meals, mood, and anything worth knowing.']
+        ],
+        vaccination: [
+          'Written care instructions, including feeding portions and timing.',
+          'Agreed home access and emergency contact details.',
+          'Vet contact details and any relevant health or behaviour notes.',
+          'Food, supplies, and any requested care items available at home.'
+        ],
+        includes: [
+          'Feeding and fresh water to your routine',
+          'One-on-one companionship and play',
+          'Home and feeding area left tidy',
+          'Photo + written visit update'
+        ]
+      },
+      feed: {
+        title: 'Feed Animals',
+        icon: 'utensils',
+        meta: [['clock', 'Per visit'], ['heart', 'Dogs, cats & other pets']],
+        intro: 'A dependable home visit to serve your pets’ meals and refresh their water while you are out.',
+        steps: [
+          ['Arrival & access', 'We enter using the agreed access method and check that your pets are safe.'],
+          ['Check feeding notes', 'We follow your written instructions for food, portion sizes, and meal timing.'],
+          ['Serve food & water', 'We prepare the meal, refresh drinking water, and check that bowls are clean.'],
+          ['Tidy feeding area', 'We clean up around the bowls and leave supplies where you keep them.'],
+          ['Visit update', 'You receive a photo and a note confirming the visit and meal.']
+        ],
+        vaccination: [
+          'Written feeding instructions, portions, and schedule provided.',
+          'Food and any required supplies available at home.',
+          'Agreed home access and emergency contact details.',
+          'Vet contact details and any important care notes on file.'
+        ],
+        includes: [
+          'Meals served to your instructions',
+          'Fresh water and bowl check',
+          'Feeding area left tidy',
+          'Photo + written visit update'
+        ]
+      }
+    };
+
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+    window.fillServiceModal = function (key) {
+      var s = SERVICES[key] || SERVICES.solo;
+      document.getElementById('service-modal-title').textContent = s.title;
+      document.getElementById('service-modal-icon').innerHTML = '<i data-lucide="' + s.icon + '"></i>';
+
+      var html = '';
+      html += '<div class="flex flex-wrap gap-2">' + s.meta.map(function (m) {
+        return '<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-cream-100 text-forest-900 text-xs font-semibold"><i data-lucide="' + m[0] + '" class="!w-4 !h-4"></i>' + esc(m[1]) + '</span>';
+      }).join('') + '</div>';
+      html += '<p class="mt-4 text-slate-600 leading-relaxed">' + esc(s.intro) + '</p>';
+
+      html += '<h3 class="mt-7 flex items-center gap-2 font-bold text-forest-900"><i data-lucide="route" class="text-terracotta-500"></i>Step-by-step itinerary</h3>';
+      html += '<ol class="mt-4 relative border-l-2 border-forest-100 ml-3 space-y-5">' + s.steps.map(function (st, i) {
+        return '<li class="pl-6 relative"><span class="absolute -left-[13px] top-0 grid place-items-center w-6 h-6 rounded-full bg-forest-700 text-white text-xs font-bold">' + (i + 1) + '</span>' +
+               '<p class="font-semibold text-forest-900">' + esc(st[0]) + '</p><p class="text-sm text-slate-600 mt-0.5">' + esc(st[1]) + '</p></li>';
+      }).join('') + '</ol>';
+
+      html += '<div class="mt-8 grid md:grid-cols-2 gap-4">';
+      html += '<div class="rounded-2xl bg-amber-50 ring-1 ring-amber-200 p-5"><h3 class="flex items-center gap-2 font-bold text-amber-900"><i data-lucide="clipboard-check"></i>Care &amp; access requirements</h3><ul class="mt-3 space-y-2 text-sm text-amber-950/80">' +
+              s.vaccination.map(function (v) { return '<li class="flex gap-2"><i data-lucide="check" class="!w-4 !h-4 mt-0.5 text-amber-600"></i><span>' + esc(v) + '</span></li>'; }).join('') + '</ul></div>';
+      html += '<div class="rounded-2xl bg-forest-50 ring-1 ring-forest-100 p-5"><h3 class="flex items-center gap-2 font-bold text-forest-900"><i data-lucide="package-check"></i>What’s included</h3><ul class="mt-3 space-y-2 text-sm text-forest-900/80">' +
+              s.includes.map(function (v) { return '<li class="flex gap-2"><i data-lucide="circle-check" class="!w-4 !h-4 mt-0.5 text-forest-600"></i><span>' + esc(v) + '</span></li>'; }).join('') + '</ul></div>';
+      html += '</div>';
+
+      document.getElementById('service-modal-body').innerHTML = html;
+      if (window.BP) window.BP.renderIcons();
+    };
+  })();
+  </script>
+
+  <!-- ===================== FX: scroll reveal + paw confetti ===================== -->
+  <script>
+  (function () {
+    'use strict';
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    window.BP = window.BP || {};
+    window.BP.pawBurst = function (x, y) {
+      if (reduce) return;
+      x = x == null ? window.innerWidth / 2 : x;
+      y = y == null ? window.innerHeight / 2 : y;
+      var glyphs = ['🐾', '🦴', '⭐', '💛'];
+      for (var i = 0; i < 18; i++) {
+        var s = document.createElement('span');
+        s.className = 'paw-burst';
+        s.setAttribute('aria-hidden', 'true');
+        s.textContent = glyphs[i % glyphs.length];
+        var ang = (Math.PI * 2 * i) / 18 + Math.random() * 0.4;
+        var dist = 120 + Math.random() * 160;
+        s.style.left = x + 'px';
+        s.style.top = y + 'px';
+        s.style.setProperty('--dx', Math.cos(ang) * dist + 'px');
+        s.style.setProperty('--dy', Math.sin(ang) * dist + 'px');
+        s.style.setProperty('--rot', (Math.random() * 360 - 180) + 'deg');
+        document.body.appendChild(s);
+        setTimeout(function (el) { el.remove(); }, 1300, s);
+      }
+    };
+
+    if (reduce || !('IntersectionObserver' in window)) return;
+    var els = document.querySelectorAll('main .pop, main h2, main .tilt-grid > *');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target;
+        var idx = el.parentElement ? Math.min(Array.prototype.indexOf.call(el.parentElement.children, el), 5) : 0;
+        el.style.transitionDelay = (idx * 90) + 'ms';
+        el.classList.add('in');
+        io.unobserve(el);
+        setTimeout(function () { el.classList.remove('reveal', 'in'); el.style.transitionDelay = ''; }, 800 + idx * 90);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function (el) { el.classList.add('reveal'); io.observe(el); });
+  })();
+  </script>
+</body>
+</html>
